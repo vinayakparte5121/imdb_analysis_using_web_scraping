@@ -1,7 +1,6 @@
 import pandas as pd
 from utils import convert_runtime, convert_votes
 
-
 def load_data():
     """Load raw data"""
 

@@ -1,6 +1,5 @@
 import matplotlib.pyplot as plt
 
-
 def rating_distribution(df):
     """Plot rating distribution"""
 

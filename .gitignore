@@ -1,0 +1,11 @@
+# Ignore VS Code folders/files
+.vscode*
+**/.vscode*
+
+# Ignore Python cache
+__pycache__/
+**/__pycache__/
+
+# Ignore HTML files
+*.html
+**/*.html

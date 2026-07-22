@@ -8,7 +8,6 @@ import pandas as pd
 import time
 import os
 
-
 def get_page(url):
     """Download IMDb page"""
 

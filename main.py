@@ -10,11 +10,13 @@ from analysis import (
     save_clean_data,
 )
 
+
 from visualization import (
     rating_distribution,
     plot_movies_per_year,
     top_movies,
 )
+
 
 from utils import create_folders
 
