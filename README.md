@@ -59,7 +59,7 @@ IMDb-Analysis/
 Clone the repository
 
 ```bash
-git clone <repository_url>
+git clone https://github.com/vinayakparte5121/imdb_analysis_using_web_scraping.git
 ```
 
 Move to the project folder
